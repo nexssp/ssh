@@ -3,16 +3,16 @@ module github.com/nexssp/ssh
 go 1.27.4
 
 require (
-	github.com/nexssp/flow v0.93.0
-	github.com/nexssp/kernel v0.40.3
-	github.com/pkg/sftp v1.13.12
+	github.com/nexssp/flow v0.105.0
+	github.com/nexssp/kernel v1.0.0
+	github.com/pkg/sftp v1.13.13
 	golang.org/x/crypto v0.59.0
 	golang.org/x/sys v0.50.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
-	github.com/expr-lang/expr v1.17.8 // indirect
+	github.com/expr-lang/expr v1.18.1 // indirect
 	github.com/gabriel-vasile/mimetype v1.4.16 // indirect
 	github.com/go-playground/locales v0.14.2 // indirect
 	github.com/go-playground/universal-translator v0.18.2 // indirect
@@ -20,7 +20,7 @@ require (
 	github.com/kr/fs v0.1.0 // indirect
 	github.com/kr/text v0.2.0 // indirect
 	github.com/leodido/go-urn v1.5.0 // indirect
-	github.com/nexssp/validation v0.5.0 // indirect
+	github.com/nexssp/validation v0.7.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
