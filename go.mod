@@ -3,7 +3,7 @@ module github.com/nexssp/ssh
 go 1.27.4
 
 require (
-	github.com/nexssp/flow v0.111.0
+	github.com/nexssp/flow v0.114.0
 	github.com/nexssp/kernel v1.0.0
 	github.com/pkg/sftp v1.13.13
 	golang.org/x/crypto v0.59.0
